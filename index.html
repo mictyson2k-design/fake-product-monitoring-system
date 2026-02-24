@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Review Detection</title>
+</head>
+<body style="background-color: #ebb4b4; text-align: center; font-family: Arial;">
+
+    <h2>Fake Review Detection System</h2>
+
+    <div style="margin-top: 30px; padding: 20px; background-color: white; display: inline-block; border-radius: 10px;">
+
+        <form action="/predict" method="post">
+            
+            <textarea name="review" rows="4" cols="50" 
+            placeholder="Enter review here..." required></textarea>
+            
+            <br><br>
+
+            <input type="submit" value="Check Review" 
+            style="padding: 10px 20px; font-size: 16px;">
+        
+        </form> <br>
+
+    </div>
+<a href="/dashboard">Go to Dashboard</a> 
+</body>
+</html>
